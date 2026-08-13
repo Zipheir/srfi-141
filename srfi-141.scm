@@ -6,8 +6,13 @@
    euclidean/ euclidean-quotient euclidean-remainder
    balanced/ balanced-quotient balanced-remainder)
 
-  (import scheme
-          (only (chicken base) include receive exact-integer? unless)
+  (import (except (scheme base) floor/
+                                floor-quotient
+                                floor-remainder
+                                truncate/
+                                truncate-quotient
+                                truncate-remainder)
+          (only (chicken base) receive)
           (chicken condition)
           (chicken platform)
           (chicken type))
